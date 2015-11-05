@@ -4,4 +4,4 @@ Para atualizar todas as cotas no geosan, selecione o comando:
 
 Aparecerá uma caixa de diálogo para você selecionar um diretório. Esse diretório é onde será salvo o arquivo de log do processamento de todas as cotas.
 
-Essa operação pode demorar várias horas. Você pode acompanhar a atualização acompanhando o menu do geosan.
+***Essa operação pode demorar várias horas***. Você pode acompanhar a atualização acompanhando o menu do geosan.
